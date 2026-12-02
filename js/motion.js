@@ -99,7 +99,7 @@
       alt: 'Daftar dompet DompetRumah'
     },
     catat: {
-      note: 'Catat transaksi cepat dengan pratinjau sisa saldo sebelum simpan.',
+      note: 'Catat transaksi super cepat dengan kalkulator bawaan & proyeksi sisa saldo.',
       darkImg: 'phone-catat-dark.png',
       lightImg: 'phone-catat-light.png',
       alt: 'Form catat transaksi DompetRumah'
