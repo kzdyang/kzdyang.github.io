@@ -584,7 +584,6 @@ button {
 .showcase-phone[data-mode="light"] .phone-status-overlay {
   color: rgba(36, 28, 22, 0.9);
 }
-.showcase-phone[data-mode="light"][data-screen="catat"] .phone-status-overlay,
 .showcase-phone[data-mode="light"][data-screen="tema"] .phone-status-overlay {
   color: rgba(247, 244, 238, 0.94);
 }
@@ -621,11 +620,8 @@ button {
 .showcase-phone[data-mode="light"] .phone-gesture-bar {
   background: rgba(36, 28, 22, 0.34);
 }
-.showcase-phone[data-mode="light"][data-screen="catat"] .phone-gesture-bar,
 .showcase-phone[data-mode="light"][data-screen="tema"] .phone-gesture-bar {
   background: rgba(247, 244, 238, 0.56);
-}
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05);
 }
 
 .showcase-phone img {
